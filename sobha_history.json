@@ -15,7 +15,7 @@
     "first_seen": "2026-07-21",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 0
+    "consecutive_misses": 1
   },
   "82277eac": {
     "hash": "82277eac",
@@ -67,10 +67,9 @@
     "source": "NoBroker",
     "link": "https://www.nobroker.in/property/buy/3-bhk-apartment-for-sale-in-panathur-bangalore/8aa9af849f707ed7019f70f048ab2d46/detail",
     "first_seen": "2026-07-21",
-    "last_seen": "2026-12-15",
-    "status": "delisted",
-    "consecutive_misses": 1,
-    "delisted_on": "2026-12-16"
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "consecutive_misses": 0
   },
   "f57fb777": {
     "hash": "f57fb777",
@@ -126,7 +125,7 @@
     "first_seen": "2026-07-21",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 0
+    "consecutive_misses": 1
   },
   "5094bb29": {
     "hash": "5094bb29",
@@ -578,7 +577,7 @@
     "first_seen": "2026-07-21",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 0
+    "consecutive_misses": 1
   },
   "8e490f8a": {
     "hash": "8e490f8a",
@@ -596,7 +595,7 @@
     "first_seen": "2026-07-21",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 1
+    "consecutive_misses": 0
   },
   "cc949be7": {
     "hash": "cc949be7",
@@ -670,7 +669,7 @@
     "first_seen": "2026-07-21",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 0
+    "consecutive_misses": 1
   },
   "09d7ef8c": {
     "hash": "09d7ef8c",
@@ -791,7 +790,7 @@
     "total_floors": 18,
     "area": 1611,
     "facing": "East",
-    "possession": "Dec 2026",
+    "possession": "Jan 2027",
     "price": "\u20b9 2.76 Crores",
     "price_raw": 27575000,
     "source": "NoBroker",
@@ -944,7 +943,7 @@
     "first_seen": "2026-07-21",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 1
+    "consecutive_misses": 0
   },
   "0cbfa734": {
     "hash": "0cbfa734",
@@ -1216,7 +1215,7 @@
     "first_seen": "2026-07-21",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 0
+    "consecutive_misses": 1
   },
   "1af705cf": {
     "hash": "1af705cf",
@@ -1325,7 +1324,7 @@
     "first_seen": "2026-07-21",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 1
+    "consecutive_misses": 0
   },
   "f89fda5f": {
     "hash": "f89fda5f",
@@ -1450,7 +1449,7 @@
     "first_seen": "2026-07-21",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 0
+    "consecutive_misses": 1
   },
   "f31cfc24": {
     "hash": "f31cfc24",
@@ -1741,7 +1740,7 @@
     "first_seen": "2026-07-21",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 0
+    "consecutive_misses": 1
   },
   "2943d324": {
     "hash": "2943d324",
@@ -2122,7 +2121,7 @@
     "first_seen": "2026-08-13",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 0
+    "consecutive_misses": 1
   },
   "7489bea5": {
     "hash": "7489bea5",
@@ -2267,7 +2266,7 @@
     "first_seen": "2026-08-18",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 0
+    "consecutive_misses": 1
   },
   "52b21bf4": {
     "hash": "52b21bf4",
@@ -2738,7 +2737,7 @@
     "first_seen": "2026-08-28",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 1
+    "consecutive_misses": 0
   },
   "70058f06": {
     "hash": "70058f06",
@@ -3833,7 +3832,7 @@
     "first_seen": "2026-11-27",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 0
+    "consecutive_misses": 1
   },
   "7e290b51": {
     "hash": "7e290b51",
@@ -3906,7 +3905,7 @@
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-16",
     "status": "active",
-    "consecutive_misses": 0
+    "consecutive_misses": 1
   },
   "20d03ace": {
     "hash": "20d03ace",
